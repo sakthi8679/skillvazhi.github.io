@@ -1,0 +1,266 @@
+{
+  "quotes": [
+    {
+      "en": "Small daily progress beats waiting for the perfect study plan.",
+      "ta": "சரியான திட்டத்திற்காக காத்திருப்பதை விட, தினமும் சிறிது கற்பதே சிறந்தது."
+    },
+    {
+      "en": "Don't just watch the playlist — pause and write the code yourself.",
+      "ta": "வீடியோவை மட்டும் பார்க்காதீர்கள்; நிறுத்திவிட்டு நீங்களே கோடிங் எழுதிப் பாருங்கள்."
+    },
+    {
+      "en": "Strong fundamentals in SQL, Python, and OS never go out of style.",
+      "ta": "SQL, Python மற்றும் OS அடிப்படைகளை வலுவாகக் கற்றால் என்றும் மதிப்பு இருக்கும்."
+    },
+    {
+      "en": "Build one small project every week to turn theory into proof.",
+      "ta": "கற்றதை நிரூபிக்க வாரத்திற்கு ஒரு சிறிய திட்டத்தை (project) உருவாக்குங்கள்."
+    },
+    {
+      "en": "Twenty-five focused minutes today is better than zero tomorrow.",
+      "ta": "நாளை செய்வதை விட இன்று 25 நிமிடங்கள் கவனம் செலுத்திப் படிப்பதே மேலானது."
+    }
+  ],
+  "resources": [
+    {
+      "id": "py-ta",
+      "category": "languages",
+      "playlistLang": "ta",
+      "tag": "Python",
+      "title": {
+        "en": "Python Full Course (Tamil Playlists)",
+        "ta": "பைதான் முழுப் பாடத்திட்டம் (தமிழ்)"
+      },
+      "description": {
+        "en": "Beginner-to-intermediate Python playlists covering syntax, loops, functions, and mini projects.",
+        "ta": "அடிப்படை சிண்டாக்ஸ் முதல் ஃபங்ஷன்ஸ் மற்றும் சிறிய திட்டங்கள் வரை தமிழில் பைதான்."
+      },
+      "url": "https://www.youtube.com/results?search_query=python+full+course+tamil+playlist"
+    },
+    {
+      "id": "java-ta",
+      "category": "languages",
+      "playlistLang": "ta",
+      "tag": "Java",
+      "title": {
+        "en": "Java & OOP Fundamentals (Tamil)",
+        "ta": "ஜாவா மற்றும் OOP அடிப்படைகள் (தமிழ்)"
+      },
+      "description": {
+        "en": "Core Java, object-oriented programming, collections, and interview-ready practice.",
+        "ta": "கோர் ஜாவா, OOP கருத்துகள் மற்றும் நேர்காணலுக்கான பயிற்சி வீடியோக்கள்."
+      },
+      "url": "https://www.youtube.com/results?search_query=java+full+course+tamil+playlist"
+    },
+    {
+      "id": "cpp-en",
+      "category": "languages",
+      "playlistLang": "en",
+      "tag": "C++",
+      "title": {
+        "en": "C++ & Problem Solving (English)",
+        "ta": "C++ மற்றும் சிக்கல் தீர்க்கும் பயிற்சி (ஆங்கிலம்)"
+      },
+      "description": {
+        "en": "Learn C++ basics, STL, pointers, and DSA foundations through structured playlists.",
+        "ta": "C++ அடிப்படைகள், STL மற்றும் DSA கற்கத் தேவையான ஆங்கிலப் பிளேலிஸ்ட்கள்."
+      },
+      "url": "https://www.youtube.com/results?search_query=c%2B%2B+full+course+playlist"
+    },
+    {
+      "id": "csharp-en",
+      "category": "languages",
+      "playlistLang": "en",
+      "tag": "C#",
+      "title": {
+        "en": "C# & .NET Beginner Track",
+        "ta": "C# மற்றும் .NET தொடக்கப் பாடத்திட்டம்"
+      },
+      "description": {
+        "en": "Foundational C# lessons for backend development, desktop apps, and Unity basics.",
+        "ta": "பேக்எண்ட் மற்றும் ஆப் மேம்பாட்டிற்கான C# அடிப்படைப் பாடங்கள்."
+      },
+      "url": "https://www.youtube.com/results?search_query=c%23+full+course+playlist"
+    },
+    {
+      "id": "rust-en",
+      "category": "languages",
+      "playlistLang": "en",
+      "tag": "Rust",
+      "title": {
+        "en": "Rust Programming Essentials",
+        "ta": "ரஸ்ட் (Rust) நிரலாக்க அடிப்படைகள்"
+      },
+      "description": {
+        "en": "Ownership, borrowing, memory safety, and building fast CLI tools with Rust.",
+        "ta": "Ownership, memory safety மற்றும் வேகமான CLI கருவிகளை உருவாக்க Rust பயிற்சி."
+      },
+      "url": "https://www.youtube.com/results?search_query=rust+programming+full+course+playlist"
+    },
+    {
+      "id": "cs-os",
+      "category": "cs",
+      "playlistLang": "both",
+      "tag": "OS",
+      "title": {
+        "en": "Operating Systems (OS) Core Concepts",
+        "ta": "இயக்க முறைமைகள் (OS) அடிப்படைகள்"
+      },
+      "description": {
+        "en": "Processes, threads, CPU scheduling, deadlocks, and memory management explained clearly.",
+        "ta": "Processes, threads, CPU scheduling மற்றும் memory management பற்றிய எளிய விளக்கம்."
+      },
+      "url": "https://www.youtube.com/results?search_query=operating+systems+full+course+tamil+english"
+    },
+    {
+      "id": "cs-dbms",
+      "category": "cs",
+      "playlistLang": "ta",
+      "tag": "DBMS & SQL",
+      "title": {
+        "en": "DBMS & SQL Queries (Tamil)",
+        "ta": "DBMS மற்றும் SQL வினவல்கள் (தமிழ்)"
+      },
+      "description": {
+        "en": "Relational databases, normalization, joins, indexing, and hands-on SQL practice.",
+        "ta": "Normalization, joins, indexing மற்றும் நேரடி SQL பயிற்சிகள்."
+      },
+      "url": "https://www.youtube.com/results?search_query=dbms+sql+full+course+tamil+playlist"
+    },
+    {
+      "id": "cs-net",
+      "category": "cs",
+      "playlistLang": "en",
+      "tag": "Networking",
+      "title": {
+        "en": "Computer Networking Basics",
+        "ta": "கணினி வலையமைப்பு (Networking) அடிப்படைகள்"
+      },
+      "description": {
+        "en": "OSI model, TCP/IP, DNS, HTTP/HTTPS, and subnetting for placements and interviews.",
+        "ta": "OSI model, TCP/IP, DNS மற்றும் HTTP/HTTPS பற்றிய நேர்காணல் தயாரிப்பு."
+      },
+      "url": "https://www.youtube.com/results?search_query=computer+networking+full+course+playlist"
+    },
+    {
+      "id": "nt-excel",
+      "category": "nontech",
+      "playlistLang": "ta",
+      "tag": "Business & Excel",
+      "title": {
+        "en": "Excel & Business Operations (Tamil)",
+        "ta": "Excel மற்றும் வணிகச் செயல்பாடுகள் (தமிழ்)"
+      },
+      "description": {
+        "en": "Formulas, pivot tables, reporting, and analytical workflows for entry-level roles.",
+        "ta": "Formulas, pivot tables மற்றும் அறிக்கை தயாரிப்புக்கான எளிய தமிழ் வழிகாட்டி."
+      },
+      "url": "https://www.youtube.com/results?search_query=excel+full+course+tamil+playlist"
+    },
+    {
+      "id": "nt-comm",
+      "category": "nontech",
+      "playlistLang": "both",
+      "tag": "Career & Comm",
+      "title": {
+        "en": "Communication & Interview Preparation",
+        "ta": "தொடர்பாடல் திறன் & நேர்காணல் தயாரிப்பு"
+      },
+      "description": {
+        "en": "Resume writing, mock interviews, email etiquette, and spoken English tips for freshers.",
+        "ta": "ரெஸ்யூம் தயாரிப்பு, நேர்காணல் பயிற்சி மற்றும் ஆங்கிலத் தொடர்பாடல் குறிப்புகள்."
+      },
+      "url": "https://www.youtube.com/results?search_query=fresher+interview+preparation+tamil+english"
+    },
+    {
+      "id": "nt-mkt",
+      "category": "nontech",
+      "playlistLang": "en",
+      "tag": "Marketing",
+      "title": {
+        "en": "Digital Marketing & Product Basics",
+        "ta": "டிஜிட்டல் மார்க்கெட்டிங் அடிப்படைகள்"
+      },
+      "description": {
+        "en": "SEO, content strategy, analytics, and sales fundamentals for non-coding tech careers.",
+        "ta": "கோடிங் இல்லாத தொழில்நுட்பப் பணிகளுக்கான SEO, மார்க்கெட்டிங் மற்றும் பகுப்பாய்வு."
+      },
+      "url": "https://www.youtube.com/results?search_query=digital+marketing+full+course+playlist"
+    },
+    {
+      "id": "cert-fcc",
+      "category": "certificates",
+      "playlistLang": "en",
+      "tag": "Free Cert",
+      "title": {
+        "en": "freeCodeCamp Certifications",
+        "ta": "freeCodeCamp இலவச சான்றிதழ்கள்"
+      },
+      "description": {
+        "en": "Project-based free certifications in web development, Python, SQL, and data analysis.",
+        "ta": "வெப் டெவலப்மெண்ட், Python மற்றும் டேட்டா பகுப்பாய்விற்கான இலவச சான்றிதழ்கள்."
+      },
+      "url": "https://www.freecodecamp.org/learn"
+    },
+    {
+      "id": "cert-kaggle",
+      "category": "certificates",
+      "playlistLang": "en",
+      "tag": "Free Cert",
+      "title": {
+        "en": "Kaggle Learn Micro-Courses",
+        "ta": "Kaggle Learn இலவச குறுகிய படிப்புகள்"
+      },
+      "description": {
+        "en": "Hands-on free courses with certificates covering Python, Pandas, SQL, and Machine Learning.",
+        "ta": "Python, Pandas, SQL மற்றும் ML க்கான இலவச நடைமுறைப் படிப்புகள் & சான்றிதழ்கள்."
+      },
+      "url": "https://www.kaggle.com/learn"
+    },
+    {
+      "id": "cert-cs50",
+      "category": "certificates",
+      "playlistLang": "en",
+      "tag": "Free Cert",
+      "title": {
+        "en": "Harvard CS50x",
+        "ta": "ஹார்வர்ட் CS50x இலவசப் படிப்பு"
+      },
+      "description": {
+        "en": "World-class introduction to computer science, algorithms, C, Python, SQL, and web basics.",
+        "ta": "கணினி அறிவியல், C, Python மற்றும் SQL க்கான உலகத்தரம் வாய்ந்த அறிமுகப் படிப்பு."
+      },
+      "url": "https://cs50.harvard.edu/x/"
+    },
+    {
+      "id": "cert-ms",
+      "category": "certificates",
+      "playlistLang": "en",
+      "tag": "Free Badges",
+      "title": {
+        "en": "Microsoft Learn Paths",
+        "ta": "Microsoft Learn கற்றல் பாதைகள்"
+      },
+      "description": {
+        "en": "Free official learning paths and achievement badges across Excel, Power BI, AI, and cloud.",
+        "ta": "Excel, Power BI, AI மற்றும் கிளவுட் தொழில்நுட்பங்களுக்கான இலவச அதிகாரப்பூர்வப் பாதைகள்."
+      },
+      "url": "https://learn.microsoft.com/en-us/training/"
+    },
+    {
+      "id": "cert-cisco",
+      "category": "certificates",
+      "playlistLang": "en",
+      "tag": "Free Cert",
+      "title": {
+        "en": "Cisco Networking Academy",
+        "ta": "Cisco Networking Academy இலவசப் படிப்புகள்"
+      },
+      "description": {
+        "en": "Free beginner courses in networking, cybersecurity, and Python with digital badges.",
+        "ta": "நெட்வொர்க்கிங், சைபர் பாதுகாப்பு மற்றும் Python க்கான இலவச சான்றிதழ் படிப்புகள்."
+      },
+      "url": "https://www.netacad.com/"
+    }
+  ]
+}

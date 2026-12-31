@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillVazhi — Free Bilingual Learning Roadmap</title>
+  <meta name="description" content="Free YouTube playlists, CS fundamentals, non-tech paths, free certificates, and focus tools in English and Tamil." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand">
+        <span class="brand-mark" aria-hidden="true">SV</span>
+        <div>
+          <span class="brand-name">SkillVazhi</span>
+          <span id="brand-subtitle" class="brand-subtitle">Your free roadmap from zero to job-ready</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">Dark</button>
+        <button id="lang-toggle" class="btn btn-outline" type="button">தமிழ்</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero & Daily Motivation -->
+    <section class="hero-grid">
+      <div class="hero-card">
+        <h1 id="hero-title">Learn core skills for free, one focused step at a time.</h1>
+        <p id="hero-desc">
+          Curated YouTube playlists, CS fundamentals, non-tech career paths, and verified free certificates — built for students and freshers in English and Tamil.
+        </p>
+      </div>
+
+      <div class="quote-card">
+        <span id="quote-label" class="eyebrow">Daily Motivation</span>
+        <blockquote id="quote-text" class="quote-text">Loading daily prompt...</blockquote>
+        <button id="next-quote-btn" class="btn btn-ghost btn-sm" type="button">Next prompt</button>
+      </div>
+    </section>
+
+    <!-- Focus Timer -->
+    <section class="timer-card" aria-labelledby="timer-heading">
+      <div class="timer-top">
+        <div>
+          <h2 id="timer-heading">Focus Timer</h2>
+          <p id="timer-status" class="muted-text">Stay focused for 25 minutes, then take a short break.</p>
+        </div>
+        <div class="timer-modes">
+          <button id="mode-focus" class="chip active" type="button">Focus (25m)</button>
+          <button id="mode-break" class="chip" type="button">Break (5m)</button>
+        </div>
+      </div>
+
+      <div class="timer-body">
+        <div id="timer-display" class="timer-display" role="timer" aria-live="off">25:00</div>
+        <div class="timer-controls">
+          <button id="timer-start" class="btn btn-primary" type="button">Start</button>
+          <button id="timer-reset" class="btn btn-outline" type="button">Reset</button>
+          <button id="reminder-toggle" class="btn btn-ghost" type="button">Enable Reminders</button>
+        </div>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="timer-progress" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- Resource Directory -->
+    <section class="directory-section" aria-labelledby="dir-heading">
+      <div class="dir-header">
+        <div>
+          <h2 id="dir-heading">Learning Directory</h2>
+          <p id="result-count" class="muted-text">0 resources</p>
+        </div>
+        <input id="search-input" class="search-input" type="search" placeholder="Search Python, SQL, DBMS, certificates..." />
+      </div>
+
+      <div class="filter-bar">
+        <div id="category-tabs" class="filter-group" role="tablist" aria-label="Resource categories">
+          <button class="chip active" data-category="all" type="button">All</button>
+          <button class="chip" data-category="languages" type="button">Languages</button>
+          <button class="chip" data-category="cs" type="button">CS Fundamentals</button>
+          <button class="chip" data-category="nontech" type="button">Non-Tech Roles</button>
+          <button class="chip" data-category="certificates" type="button">Free Certificates</button>
+          <button class="chip" data-category="saved" type="button">Saved</button>
+        </div>
+
+        <div id="playlist-lang-filters" class="filter-group" aria-label="Resource language filter">
+          <button class="chip active" data-plang="all" type="button">All Langs</button>
+          <button class="chip" data-plang="ta" type="button">தமிழ்</button>
+          <button class="chip" data-plang="en" type="button">English</button>
+          <button class="chip" data-plang="both" type="button">Both</button>
+        </div>
+      </div>
+
+      <div id="error-banner" class="error-banner" hidden></div>
+      <div id="resource-grid" class="resource-grid"></div>
+      <p id="empty-state" class="empty-state" hidden>No matching resources found. Try another keyword or filter.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="footer-text">SkillVazhi · Free open learning roadmap in English &amp; Tamil.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
